@@ -1,12 +1,14 @@
+import {BrowserRouter, Routes, Route} from 'react-router-dom';
 import "./App.css";
-import Header from "./components/Header";
+import DashboardPage from './pages/DashboardPage';
 
 const App = () => {
 	return (
-		<Header
-			name="John Doe"
-			body="qdas idjas iwi daskjdo"
-		/>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<DashboardPage/>} />
+        </Routes>
+      </BrowserRouter>
 	);
 }
 
