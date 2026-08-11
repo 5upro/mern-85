@@ -4,9 +4,9 @@ A MERN stack project that encompasses all projects under MERN-85 course.
 
 ## Structure
 
-- `backend-server` - Express and MongoDB backend
-- `server` - additional server-side code
-- `my-app` - React frontend
+- `backend-server` - Express and MongoDB backend (TS Based/Modular Monolith)
+- `server` - additional server-side code (JS Based/Monolith)
+- `my-app` - React frontend (Vite)
 
 ## Setup
 
@@ -20,8 +20,8 @@ cd mern-85
 Install dependencies in each folder:
 
 ```bash
-cd backend-server && npm install
-cd ../my-app && npm install
+cd backend-server && pnpm install
+cd ../my-app && pnpm install
 ```
 
 ## Running
@@ -30,14 +30,14 @@ Start the backend:
 
 ```bash
 cd backend-server
-npm start
+pnpm run dev
 ```
 
 Start the frontend:
 
 ```bash
 cd my-app
-npm start
+pnpm run dev
 ```
 
 ## Environment Variables
