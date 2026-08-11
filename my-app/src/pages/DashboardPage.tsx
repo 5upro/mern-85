@@ -3,6 +3,11 @@ import Sidebar from "../components/Sidebar";
 import Topbar from "../components/Topbar";
 import Footer from "../components/Footer";
 import LogoutModal from "../components/LogoutModal";
+import Button from "../components/Button";
+
+const handleClick = () => {
+    alert("Button Clicked!");
+};
 
 const DashboardPage: React.FC = () => {
 	return (
@@ -23,6 +28,10 @@ const DashboardPage: React.FC = () => {
 						<div className="container-fluid">
 							{/* Page Heading */}
 							<h1 className="h3 mb-4 text-gray-800">Blank Page</h1>
+							<Button
+								lable="Click Me!"
+								onClick={handleClick}
+							/>
 						</div>
 						{/* /.container-fluid */}
 					</div>

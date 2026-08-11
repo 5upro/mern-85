@@ -24,7 +24,6 @@ const AddCategoryPage: React.FC = () => {
 						<div className="container-fluid">
 							{/* Page Heading */}
 							<h1 className="h3 mb-4 text-gray-800">Add Catogory</h1>
-						</div>
 							<p> Catogory name</p>
 							<p>
 								<input
@@ -40,14 +39,13 @@ const AddCategoryPage: React.FC = () => {
 								<button
 									className="btn btn-primary"
 									onClick={async () => {
-										var fd = new FormData();
-										fd.append('cname', catogoryName);
-
-										var resp = await fetch('http://localhost:2000/cat/add', {
+										var resp = await fetch('http://localhost:5000/categories', {
 											method: 'POST',
-											body: fd
+											headers: {
+												'Content-Type': 'application/json'
+											},
+											body: JSON.stringify({ categoryName: catogoryName })
 										});
-
 										var data = await resp.json();
 										console.log(data);
 										setcatogoryName('');
@@ -56,6 +54,7 @@ const AddCategoryPage: React.FC = () => {
 									Add Catogory
 								</button>
 							</p>
+						</div>
 						{/* /.container-fluid */}
 					</div>
 					{/* End of Main Content */}
